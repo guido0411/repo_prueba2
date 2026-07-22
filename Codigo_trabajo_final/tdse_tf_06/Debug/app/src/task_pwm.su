@@ -1,0 +1,5 @@
+../app/src/task_pwm.c:65:6:pwm_init	8	static
+../app/src/task_pwm.c:83:6:pwm_is_busy	4	static
+../app/src/task_pwm.c:88:13:buzzer_set_frequency	24	static
+../app/src/task_pwm.c:121:6:buzzer_play_finish_melody	8	static
+../app/src/task_pwm.c:135:6:pwm_update	8	static
