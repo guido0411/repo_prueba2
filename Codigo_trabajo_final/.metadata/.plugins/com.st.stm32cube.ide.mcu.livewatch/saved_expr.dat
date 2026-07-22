@@ -1,7 +1,0 @@
-task_uart_dta_list
-task_actuator_dta_list
-task_system_dta
-task_sensor_dta_list
-task_uart_dta_list
-g_app_tick_cnt
-b_time_update_required
