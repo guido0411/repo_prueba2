@@ -1,8 +1,0 @@
-../app/src/task_memoria.c:19:17:GetPage	1
-../app/src/task_memoria.c:73:10:Flash_Write_Data	4
-../app/src/task_memoria.c:111:6:Flash_Read_Data	2
-../app/src/task_memoria.c:121:8:get_last_mode	1
-../app/src/task_memoria.c:126:6:set_last_mode	1
-../app/src/task_memoria.c:142:6:mem_save_all_users	1
-../app/src/task_memoria.c:148:6:mem_init	3
-../app/src/task_memoria.c:170:6:mem_update_user	2

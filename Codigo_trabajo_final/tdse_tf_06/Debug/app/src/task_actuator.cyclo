@@ -1,3 +1,0 @@
-../app/src/task_actuator.c:111:6:task_actuator_init	4
-../app/src/task_actuator.c:166:6:task_actuator_update	4
-../app/src/task_actuator.c:205:6:task_actuator_statechart	22
